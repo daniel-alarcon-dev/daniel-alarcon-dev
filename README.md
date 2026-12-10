@@ -37,15 +37,6 @@ Proyecto real para los restaurantes de la **Utah Tech University**, que ahora de
 
 `React 19` `TypeScript` `Node.js/Express` `PostgreSQL (Neon)` `Drizzle ORM` `Zod` `Render`
 
-### 🍽️ [La Pizarra del Barrio](https://gastronomic-discovery-hub.vercel.app)
-**Co-fundador y desarrollador**
-
-Plataforma para descubrir menús del día y tabernas en Almería, con mapa interactivo y feed de locales pensado para móvil.
-
-`TanStack Start` `MapLibre GL` `PostgreSQL (Neon)` `Drizzle ORM` `Vercel`
-
-<sub>El código es privado.</sub>
-
 ### 👥 [Ivins YSA Engage · Showcase](https://github.com/daniel-alarcon-dev/Ivins-YSA-Engage-Showcase)
 **Desarrollador Full Stack (proyecto) · Ivins YSA Ward (Utah)** · Ene. 2026 - Jun. 2026
 
@@ -59,6 +50,15 @@ Llevé la refactorización de un prototipo hasta una plataforma comunitaria y de
 Aplicación que analiza datos de rendimiento y genera consejos personalizados con **modelos de lenguaje locales (Ollama)**, sin enviar los datos a servicios de terceros. Como caso de uso descarga partidas desde la API oficial de Riot, las guarda en SQLite y calcula métricas por rol que se comparan con objetivos y con el rival de línea.
 
 `Python` `Ollama (LLM local)` `SQLite` `API de Riot`
+
+### 🍽️ [La Pizarra del Barrio](https://gastronomic-discovery-hub.vercel.app)
+**Co-fundador y desarrollador**
+
+Plataforma para descubrir menús del día y tabernas en Almería, con mapa interactivo y feed de locales pensado para móvil.
+
+`TanStack Start` `MapLibre GL` `PostgreSQL (Neon)` `Drizzle ORM` `Vercel`
+
+<sub>El código es privado.</sub>
 
 ---
 
@@ -107,13 +107,6 @@ Aplicación que analiza datos de rendimiento y genera consejos personalizados co
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
 
 Seguridad web en cada despliegue: bcrypt, sesiones en cookies httpOnly, CSP y cabeceras de seguridad, validación de extremo a extremo con Zod.
-
----
-
-## 📊 Estadísticas
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=daniel-alarcon-dev&show_icons=true&hide_border=true&locale=es)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=daniel-alarcon-dev&layout=compact&hide_border=true&locale=es)
 
 ---
 
