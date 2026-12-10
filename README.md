@@ -110,6 +110,15 @@ Seguridad web en cada despliegue: bcrypt, sesiones en cookies httpOnly, CSP y ca
 
 ---
 
+## 📊 Estadísticas
+
+![Racha de contribuciones](https://streak-stats.demolab.com/?user=daniel-alarcon-dev&theme=github-dark-blue&hide_border=true&locale=es)
+
+![Estadísticas de GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daniel-alarcon-dev&theme=github_dark)
+![Lenguajes por commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daniel-alarcon-dev&theme=github_dark)
+
+---
+
 ## 🎓 Formación
 
 - **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)**, Instituto Digitech · 2024 - Ene. 2027
